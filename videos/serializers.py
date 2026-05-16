@@ -36,5 +36,4 @@ class UserMetricSerializer(serializers.ModelSerializer):
 
     class Meta:
         model = get_user_model()
-        fields = ["username", "sum_likes"]
-        order_by = ["sum_likes"]
+        fields = ["id", "username", "sum_likes"]

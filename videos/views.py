@@ -1,4 +1,4 @@
-from django.db.models import Q, Value, Sum, OuterRef, Subquery
+from django.db.models import Q, Value, Sum, OuterRef, Subquery, Prefetch
 from django.db.models.functions import Coalesce
 from django.contrib.auth import get_user_model
 from rest_framework.viewsets import ReadOnlyModelViewSet, GenericViewSet
